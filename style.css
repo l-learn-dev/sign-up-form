@@ -1,0 +1,180 @@
+@font-face {
+  font-family: logoFont;
+  src: url(Norse-Bold.otf);
+}
+
+:root {
+  font-size: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  overflow-y: hidden;
+  display: flex;
+
+  font-family: Helvetica, sans-serif;
+}
+
+/* div for background image, logo-container, credits */
+
+#left {
+  flex: 1;
+  height: 100%;
+  background-image: url("leaf-bg.jpg");
+  background-size: cover;
+  position: relative;
+}
+
+/* div for logo and name */
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-left: auto;
+  margin-rght: auto;
+  position: relative;
+  top: 20vh;
+}
+
+img {
+  width: 50px;
+  height: auto;
+}
+
+.logo-container > h1 {
+  font-family: logoFont;
+  font-size: 4rem;
+  color: white;
+  align-self: center;
+  line-height: 1;
+  border: 1px solid red;
+}
+
+.credits {
+  text-align: center;
+  color: white;
+  position: relative;
+  top: 80svh;
+}
+
+.credits span {
+  text-decoration: underline;
+}
+
+#right {
+  flex: 2;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f2f2f2ff;
+}
+
+.content-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.desc {
+  padding: 0 36px;
+}
+
+.content-container > p,
+button {
+  margin-left: 36px;
+}
+
+.desc {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.desc > p {
+  line-height: 1.5;
+  font-weight: bold;
+}
+
+.desc > p > span {
+  font-style: italic;
+}
+
+.content-container > p > span {
+  color: #596d48;
+  font-weight: bold;
+}
+
+.main {
+  padding: 36px 36px;
+  background-color: white;
+  box-shadow: 0 4px 4px #aaaaaaff;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+legend {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 54px;
+}
+
+.first,
+.second {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+label {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+input:focus {
+  border: 1px solid #048effff;
+  box-shadow: 2px 2px 4px #a9a9a9ff;
+}
+
+input {
+  width: 200px;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 4px 4px;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  outline: none;
+}
+
+input[type="password"]:user-invalid {
+  border: 1px solid red;
+}
+
+button {
+  margin-top: 24px;
+  padding: 12px 12px;
+  border-radius: 8px;
+  border-style: none;
+  background-color: #596d48;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+}

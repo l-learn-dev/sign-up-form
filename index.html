@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
+    <title>Sign-up Form</title>
+  </head>
+  <body>
+    <div id="left">
+      <div class="logo-container">
+        <img src="./odin-logo.png"></img>
+        <h1>ODIN</h1>
+      </div>
+      <p class="credits">Photo by <span>Halie West</span> on <span>Unsplash</span></p>
+    </div>
+    <div id="right">
+      <div class="content-container">
+        <div class="desc">
+          <p>This is not a real online service! You know you need something like this in your life
+            to help you realize your deepest dreams. Sign up <span>now</span> to get started. 
+          </p>
+          <p>You <span>know</span> you want to.</p>
+        </div>
+        <form action="">
+        <div class="main">
+          <legend>Let's do this!</legend>
+          <div class="row">
+            <div class="first">
+              <label for="first_name">first name <span aria-required="required">*</span></label>
+              <input type="text" name="first_name" minlength="1" maxlength="80" required>
+            </div>
+            <div class="second">
+              <label for="last_name">last name <span aria-required="required">*</span></label>
+              <input type="text" name="last_name" minlength="1" maxlength="80" required>
+            </div>
+          </div>
+          <div class="row">
+            <div class="first">
+              <label for="email">email <span aria-required="required">*</span></label>
+              <input type="email" name="email" required>
+            </div>
+            <div class="second">
+              <label for="pnum">phone number</label>
+              <input type="tel" name="pnum">
+            </div>
+          </div>
+          <div class="row">
+            <div class="first">
+              <label for="pw">password <span aria-required="required">*</span></label>
+              <input type="password" name="pw" minlength="8" maxlength="8" required>
+            </div>
+            <div class="second">
+              <label for="conf_pw">confirm password <span aria-required="required">*</span></label>
+              <input type="password" name="conf_pw" minlength="8" required>
+            </div>
+          </div>
+        </div>
+        <button type="submit">Create Account</button>
+      </form>
+      <p>Already have an account? <span>Log in</span></p>
+
+      </div>
+    </div>
+  </body>
+</html>
